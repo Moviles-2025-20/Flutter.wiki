@@ -12,7 +12,7 @@
 | **Reasons Behind the Difficulty** | - Why do you think it’s hard to find something to do on campus spontaneously?<br>- Are there university platforms or pages with events that you use? If yes, why or why not? |
 | **Impact on Campus Experience** | - How has your experience been at the university's cultural events and activities?<br>- Do you think missing out on these activities affects your overall university experience? How? <br>- Have you participated in any cultural events or activities at the university or elsewhere? |
 | **Proposed Solution** | - We’re considering creating a tool that suggests nearby campus activities based on your available time, location, and mood. How does that sound to you?<br>- What kinds of suggestions would you like to see?  |
-| **Feedback and Improvement** | - What specific features would make this tool more appealing or useful for you?<br>- How would you prefer to access this tool?  |
+| **Feedback and Improvement** | - What specific features would make this tool more appealing or useful for you?<br>- Do you think this tool can improve your university experience? <br>- How would you prefer to access this tool? <br>- Do you have any comments or suggestions regarding the tool? |
 | **Closing** | - Thanks for sharing your experiences and ideas. Is there anything else you’d like to add about how students could make better use of their free time on campus? |
 
 
