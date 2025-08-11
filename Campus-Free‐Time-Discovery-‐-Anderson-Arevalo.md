@@ -4,16 +4,17 @@
 
 # Interview Structure 
 
-Step | Question
--- | --
-Introduction (Salute and Warm-up) | 1.  Hi! Thanks for taking the time to talk with us. Could you start by telling me your name, what you’re studying, and how long you’ve been at the university? 2. Can I record the interview?
-Understanding the Current Situation | * How often do you have free time (“huecos”) between classes?* When you have these free moments, what do you usually do?* How do you usually find out about events or activities happening on campus?* Can you describe a typical day at university for you?
-Challenges & Current Limitations | * Have you ever found yourself bored or unsure of what to do during these gaps? Can you share an example?* What difficulties do you face when trying to find something to do on campus in the moment?* Does the lack of real-time information or event visibility affect your decision to participate in activities?* How easy or hard is it to find activities that fit your available time, location, or mood?
-Reasons Behind the Difficulty | * Why do you think it’s hard to find something to do on campus spontaneously?* Are there university platforms or pages with events that you use? If yes, why or why not?* How do you usually decide whether to go to an event or activity? Is it based on distance, time, mood, or other factors?
-Impact on Campus Experience | * Do you think missing out on these activities affects your overall university experience? How?* Have you ever discovered an activity too late and wished you’d known about it earlier?* Would knowing more about current happenings influence how you use your free time?
-Proposed Solution | * We’re considering creating a tool that suggests nearby campus activities based on your available time, location, and mood. How does that sound to you?* What kinds of suggestions would you like to see? (e.g., quiet study spots, social meetups, cultural events, food options with short lines)* Would you be willing to share your preferences or mood so the suggestions are more personalized? Why or why not?
-Feedback and Improvement | * What specific features would make this tool more appealing or useful for you?* Would real-time updates or alerts be something you’d use?* How would you prefer to access this tool? (e.g., mobile app, web page, integrated into university platform)
-Closing | * Thanks for sharing your experiences and ideas. Is there anything else you’d like to add about how students could make better use of their free time on campus?
+| Step | Question |
+|--|--|
+| **Introduction** | - Hi! Thanks for taking the time to talk with us. Could you start by telling me your name, what you’re studying and semester?<br>- Can I record the interview? |
+| **Understanding the Current Situation** | - How often do you have free time (“huecos”) between classes?<br>- When you have these free moments, what do you usually do?<br>- How do you usually find out about events or activities happening on campus? |
+| **Challenges & Current Limitations** | - What difficulties do you face when trying to find something to do on campus in the moment?<br>- How easy or hard is it to find activities that fit your available time, location, or mood? |
+| **Reasons Behind the Difficulty** | - Why do you think it’s hard to find something to do on campus spontaneously?<br>- Are there university platforms or pages with events that you use? If yes, why or why not? |
+| **Impact on Campus Experience** | - Do you think missing out on these activities affects your overall university experience? How? |
+| **Proposed Solution** | - We’re considering creating a tool that suggests nearby campus activities based on your available time, location, and mood. How does that sound to you?<br>- What kinds of suggestions would you like to see?  |
+| **Feedback and Improvement** | - What specific features would make this tool more appealing or useful for you?<br>- How would you prefer to access this tool?  |
+| **Closing** | - Thanks for sharing your experiences and ideas. Is there anything else you’d like to add about how students could make better use of their free time on campus? |
+
 
 
 # Interview Summary
