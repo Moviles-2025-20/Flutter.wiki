@@ -6,7 +6,7 @@
 
 | Step | Question |
 |--|--|
-| **Introduction (Salute, Warm-up & Demographics)** | - Hi! Thanks for taking the time to talk with me. Could you start by telling me your name?<br>- Can I record the interview? <br>-What you’re studying? <br>-How long you’ve been at the university?<br>- What year/semester are you in?<br>- What is your age range? (e.g., 18–20, 21–23, 24+)<br>- Do you live near campus, or commute from farther away?<br>- How do you usually get to campus? (walk, bike, bus, car, other) |
+| **Introduction (Salute, Warm-up & Demographics)** | - Hi! Thanks for taking the time to talk with me. Could you start by telling me your name?<br>- Can I record the interview? <br>-What you’re studying? <br>-How long you’ve been at the university?<br>- What year/semester are you in?<br>- how old are you?<br>- Do you live near campus, or commute from farther away?<br>- How do you usually get to campus? (walk, bike, bus, car, other) |
 | **Understanding the Current Situation** | - How often do you have free time (“huecos”) between classes?<br>- When you have these free moments, what do you usually do?<br>- Do you like any type of activity or event that you would like to participate in in your free time? <br>- How do you usually find out about events or activities happening on campus? |
 | **Challenges & Current Limitations** | - What difficulties do you face when trying to find something to do on campus in the moment?<br>- How easy or hard is it to find activities that fit your available time, location, or mood? |
 | **Reasons Behind the Difficulty** | - Why do you think it’s hard to find something to do on campus spontaneously?<br>- Are there university platforms or pages with events that you use? If yes, why or why not? |
