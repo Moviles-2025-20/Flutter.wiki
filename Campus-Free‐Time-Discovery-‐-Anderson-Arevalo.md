@@ -5,11 +5,11 @@
 # Interview Structure 
 | step| Question|
 |-- |--|
-|  Introduction (Salute and Warm-up)| * Hi! Thanks for taking the time to talk with us. Could you start by telling me your name, what you’re studying, and how long you’ve been at the university?
-* can I record the interview? | 
+|  Introduction (Salute and Warm-up)| * Hi! Thanks for taking the time to talk with us. Could you start by telling me your name, what you’re studying, and how long you’ve been at the university? * can I record the interview? | 
 |Understanding the Current Situation: | * How often do you have free time (“huecos”) between classes? 
 * When you have these free moments, what do you usually do?|
 | | |
+|-- |--|
 
 # Interview Summary
 
