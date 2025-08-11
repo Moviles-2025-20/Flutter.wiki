@@ -6,7 +6,7 @@
 
 Step | Question
 -- | --
-Introduction (Salute and Warm-up) | * Hi! Thanks for taking the time to talk with us. Could you start by telling me your name, what you’re studying, and how long you’ve been at the university?* Can I record the interview?
+Introduction (Salute and Warm-up) | 1.  Hi! Thanks for taking the time to talk with us. Could you start by telling me your name, what you’re studying, and how long you’ve been at the university? 2. Can I record the interview?
 Understanding the Current Situation | * How often do you have free time (“huecos”) between classes?* When you have these free moments, what do you usually do?* How do you usually find out about events or activities happening on campus?* Can you describe a typical day at university for you?
 Challenges & Current Limitations | * Have you ever found yourself bored or unsure of what to do during these gaps? Can you share an example?* What difficulties do you face when trying to find something to do on campus in the moment?* Does the lack of real-time information or event visibility affect your decision to participate in activities?* How easy or hard is it to find activities that fit your available time, location, or mood?
 Reasons Behind the Difficulty | * Why do you think it’s hard to find something to do on campus spontaneously?* Are there university platforms or pages with events that you use? If yes, why or why not?* How do you usually decide whether to go to an event or activity? Is it based on distance, time, mood, or other factors?
