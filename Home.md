@@ -1,4 +1,4 @@
-# The best team
+# Team 32 Wiki
 
 ## Members:
 
