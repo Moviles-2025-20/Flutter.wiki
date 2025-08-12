@@ -1,8 +1,8 @@
 # Team 32 Wiki
 
-## Members:
+# Members:
 
-## Sprint 1
+# Sprint 1
 
 || Micro-Sprint | Due Date |
 
